@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kass Roofing — Hull | Replacements, Repairs &amp; Leak Fixes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Kass Roofing">
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="areas.html">Areas</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta nav-cta-desktop">Free Quote</a>
+  <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="services.html" onclick="toggleMenu()">Services</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
+  <a href="areas.html" onclick="toggleMenu()">Areas</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="contact.html" class="mobile-cta" onclick="toggleMenu()">Get a Free Quote</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <img src="img-new-slate-sky.jpg" alt="New slate roof by Kass Roofing">
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Roofing Specialists — Hull &amp; East Yorkshire</p>
+    <h1 class="hero-h1">
+      Roofs done<br>
+      <em>right.</em>
+    </h1>
+    <p class="hero-sub">
+      Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done to a high standard, on time and within budget.
+    </p>
+    <div class="hero-actions">
+      <a href="contact.html" class="btn-primary">
+        Get a Free Quote
+        <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+      <a href="services.html" class="btn-ghost">Our Services</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span class="hero-scroll-label">Scroll to explore</span>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div id="trust">
+  <div class="trust-item">
+    <div class="trust-icon-box">
+      <svg viewBox="0 0 24 24"><path d="M3 9.5L12 3l9 6.5V21H3V9.5z"/></svg>
+    </div>
+    <div class="trust-label">
+      <strong>Roof Replacements</strong>
+      <span>Pitched &amp; flat, all property types</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon-box">
+      <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+    </div>
+    <div class="trust-label">
+      <strong>Repairs &amp; Leak Fixes</strong>
+      <span>Fast, reliable, done right first time</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon-box">
+      <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--ink)"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="stroke:var(--ink)"/></svg>
+    </div>
+    <div class="trust-label">
+      <strong>Free Quotes</strong>
+      <span>No obligation, clear written price</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon-box">
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+    </div>
+    <div class="trust-label">
+      <strong>5-Star Rated</strong>
+      <span>Trusted by Hull homeowners</span>
+    </div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section id="intro">
+  <div class="intro-text">
+    <p class="section-label">Who we are</p>
+    <h2>Local roofers.<br>Proper <em>results.</em></h2>
+    <p>Kass Roofing are a local roofing company based in Hull, building a reputation as the team to call for professional roofing across the city and East Yorkshire.</p>
+    <p>We cover all types of roofing work — from a few missing tiles to a complete roof replacement. We turn up when we say we will, communicate throughout, and get the job done properly. <strong>That is the standard every time.</strong></p>
+    <p>All quotes are free, detailed, and carry no obligation. Give us a message and we will arrange a visit.</p>
+    <a href="about.html" class="btn-primary">
+      More About Us
+      <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+    </a>
+  </div>
+  <div class="intro-visual">
+    <div class="intro-visual-box">
+      <div class="intro-stat-row">
+        <div class="intro-stat">
+          <span class="intro-stat-num">5.0</span>
+          <span class="intro-stat-label">Star Rating</span>
+        </div>
+        <div class="intro-stat">
+          <span class="intro-stat-num">100%</span>
+          <span class="intro-stat-label">Show Up Rate</span>
+        </div>
+      </div>
+      <p class="intro-quote">"Leon at Kass Roofing was completely different. He turned up for the initial meeting exactly when agreed... The job was completed on time, within the agreed budget, and to a very high standard."</p>
+      <p class="intro-quote-attr">Paul Smith — Tiled &amp; Flat Roof Replacement</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section id="services">
+  <p class="section-label">What we do</p>
+  <h2>Every type<br>of <em>roofing.</em></h2>
+  <div class="services-groups">
+    <div class="service-group">
+      <h3 class="service-group-title">Replacements</h3>
+      <div class="service-feature">
+        <span class="service-feature-name">Pitched Roofs</span>
+        <p>Full re-roofing on houses and bungalows. Tiled, slated, any pitch. We advise on tile types and colours, and leave the site clean and tidy.</p>
+      </div>
+      <div class="service-feature">
+        <span class="service-feature-name">Flat Roofs</span>
+        <p>Flat roof replacement using modern, long-lasting materials. We assess the structure and advise the best solution for your property.</p>
+      </div>
+    </div>
+    <div class="service-group-stack">
+      <div class="service-group service-group--small">
+        <h3 class="service-group-title">Repairs &amp; Leaks</h3>
+        <ul class="service-mini-list">
+          <li><strong>Leak Investigation</strong> — Found and fixed properly, first time.</li>
+          <li><strong>Storm &amp; Damage Repairs</strong> — Missing tiles, ridges, emergency call-outs.</li>
+          <li><strong>Flashings &amp; Leadwork</strong> — Chimneys, skylights, abutments.</li>
+        </ul>
+      </div>
+      <div class="service-group service-group--small">
+        <h3 class="service-group-title">Other Works</h3>
+        <ul class="service-mini-list">
+          <li><strong>Chimney Work</strong> — Pointing, re-flashing, stack repairs.</li>
+          <li><strong>Guttering &amp; Fascias</strong> — Replacement and repair.</li>
+          <li><strong>Velux &amp; Roof Lights</strong> — Supply, fit, and flash.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="section-foot">
+    <a href="services.html" class="view-all">
+      See Full Services List
+      <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testi-header">
+    <div>
+      <p class="section-label">What customers say</p>
+      <h2>Real reviews.<br><em>Every time.</em></h2>
+    </div>
+    <div class="testi-rating">
+      <span class="testi-rating-num">5.0</span>
+      <div>
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <span class="testi-rating-label">5-Star Reviews</span>
+      </div>
+    </div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <blockquote>"Leon at Kass Roofing was completely different. He turned up exactly when agreed, followed this up with a site visit to arrange the scaffolding, and came to site at the start of the job to introduce his team. The job was completed on time, within the agreed budget, and to a very high standard. The whole process was professional, reliable, and stress-free. I would strongly recommend Kass Roofing."</blockquote>
+      <div class="testi-author">
+        <div class="testi-name-row">
+          <span class="testi-name">Paul Smith</span>
+          <span class="testi-job">Tiled &amp; Flat Roof Replacement</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <blockquote>"We needed a complete new roof on our 70 year old bungalow. Kass Roofing were recommended by a builder who we knew and trusted so we gave them the job. They were very professional and we were happy to have them around our premises. They did an excellent job at a fair price and I would be happy to recommend them to any prospective customer."</blockquote>
+      <div class="testi-author">
+        <div class="testi-name-row">
+          <span class="testi-name">Norman Barnes</span>
+          <span class="testi-job">Complete Roof Replacement</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <blockquote>"Kass Roofing did a great job on my house. Great advice on all the different types and colours of tiles, which would suit the property. Very quick and efficient with the work and all the lads were very respectful, leaving the property clean and tidy with a lovely looking new roof. Excellent service from start to finish and would highly recommend."</blockquote>
+      <div class="testi-author">
+        <div class="testi-name-row">
+          <span class="testi-name">Lee Drury</span>
+          <span class="testi-job">New Roof — Tile Replacement</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="section-foot">
+    <a href="reviews.html" class="view-all">
+      Read All Reviews
+      <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <p class="section-label">Our work</p>
+  <h2>Recent<br><em>projects.</em></h2>
+  <div class="gallery-grid">
+    <a href="img-new-terracotta.jpg" class="gallery-item">
+      <img src="img-new-terracotta.jpg" alt="New terracotta roof tiles">
+      <div class="gallery-overlay">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>View</span>
+      </div>
+    </a>
+    <a href="img-bungalow-complete.jpg" class="gallery-item">
+      <img src="img-bungalow-complete.jpg" alt="Completed bungalow re-roof">
+      <div class="gallery-overlay">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>View</span>
+      </div>
+    </a>
+    <a href="img-new-tiles-red.jpg" class="gallery-item">
+      <img src="img-new-tiles-red.jpg" alt="New red roof tiles">
+      <div class="gallery-overlay">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>View</span>
+      </div>
+    </a>
+    <a href="img-manor-scaffold.jpg" class="gallery-item">
+      <img src="img-manor-scaffold.jpg" alt="Large property roofing project">
+      <div class="gallery-overlay">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>View</span>
+      </div>
+    </a>
+    <a href="img-semi-detached.jpg" class="gallery-item">
+      <img src="img-semi-detached.jpg" alt="Semi-detached house roofing">
+      <div class="gallery-overlay">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>View</span>
+      </div>
+    </a>
+    <a href="img-scaffold-terraced.jpg" class="gallery-item">
+      <img src="img-scaffold-terraced.jpg" alt="Terraced house roofing work">
+      <div class="gallery-overlay">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>View</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- COVERAGE PREVIEW -->
+<section id="coverage">
+  <div class="coverage-wrap">
+    <div class="coverage-text">
+      <p class="section-label">Where we work</p>
+      <h2>Hull &amp; the<br>surrounding <em>area.</em></h2>
+      <p>Based in Hull, our team covers residential projects across the city and into East Yorkshire. If you are nearby, just ask — we almost certainly cover your area.</p>
+      <p>Not sure? Drop us a message and we will confirm straight away.</p>
+      <br>
+      <a href="contact.html" class="btn-primary">
+        Get in Touch
+        <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+    </div>
+    <div class="coverage-map">
+      <div class="coverage-map-title">Areas covered</div>
+      <div class="coverage-directory">
+        <div class="directory-col">
+          <h5>Hull City</h5>
+          <p>West Hull, East Hull, North Hull, Bransholme, Longhill, Bilton, Spring Bank</p>
+        </div>
+        <div class="directory-col">
+          <h5>East Yorkshire</h5>
+          <p>Beverley, Cottingham, Hessle, Anlaby, Willerby, Kirkella, Swanland</p>
+        </div>
+        <div class="directory-col">
+          <h5>Further Afield</h5>
+          <p>Howden, Goole, Bridlington, Driffield &amp; surrounding villages</p>
+        </div>
+      </div>
+      <div class="section-foot">
+        <a href="areas.html" class="view-all">
+          Full Coverage List
+          <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div id="cta">
+  <div class="cta-left">
+    <h2>Need a roofer<br>in Hull?</h2>
+    <p>Message us for a free, no-obligation quote. We will visit the site, assess the work, and give you a clear price — no vague estimates, no surprises.</p>
+  </div>
+  <div class="cta-right">
+    <div>
+      <div class="cta-number-label">Find us on Instagram</div>
+      <div class="cta-number">@kassroofing</div>
+    </div>
+    <a href="contact.html" class="btn-dark">
+      Get a Free Quote
+      <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col-brand">
+      <div class="footer-logo-wrap">
+        <img src="logo.jpg" alt="Kass Roofing">
+        <div class="footer-brand-name">
+          Kass Roofing
+          <span>Hull &amp; East Yorkshire</span>
+        </div>
+      </div>
+      <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+    </div>
+    <div>
+      <p class="footer-nav-title">Navigation</p>
+      <ul class="footer-nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="areas.html">Areas</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-nav-title">Contact</p>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+        </div>
+        <span>Hull, East Yorkshire</span>
+      </div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
+      </div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <a href="contact.html">Free Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Kass Roofing. All rights reserved.</p>
+    <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roof Repairs &amp; Leak Fixes — Kass Roofing, Hull</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Kass Roofing">
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="areas.html">Areas</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta nav-cta-desktop">Free Quote</a>
+  <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="services.html" onclick="toggleMenu()">Services</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
+  <a href="areas.html" onclick="toggleMenu()">Areas</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="contact.html" class="mobile-cta" onclick="toggleMenu()">Get a Free Quote</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero page-hero--img">
+  <div class="page-hero-bg">
+    <img src="img-old-tiles-before.jpg" alt="Roof repair and leak investigation">
+  </div>
+  <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="services.html">Services</a> <span>/</span> Repairs</div>
+  <p class="section-label">Repairs &amp; Leak Fixes</p>
+  <h1>Found and fixed<br><em>properly.</em></h1>
+  <p>Leaks, storm damage, missing tiles, flashing failures. We identify the cause — not just the symptom — and give you a clear written price before we start.</p>
+</section>
+
+<!-- WHAT WE DO -->
+<section id="svc-what">
+  <div class="svc-layout">
+    <div class="svc-text">
+      <p class="section-label">What we fix</p>
+      <h2>Every type<br>of roof <em>repair.</em></h2>
+      <p>Most roof leaks come from a small number of common causes — failed flashings, cracked or slipped tiles, deteriorated mortar on the ridge. We inspect properly, find the real source, and fix it correctly. Not a temporary patch — a proper repair.</p>
+      <p>We are honest about what is needed. If a repair will do the job, we say so. If there is a bigger underlying issue, we tell you upfront — <strong>not halfway through the work.</strong></p>
+      <ul class="svc-list">
+        <li><strong>Leak investigation</strong> — cause found and fixed properly, first time</li>
+        <li><strong>Storm &amp; wind damage</strong> — missing tiles, lifted ridges, emergency call-outs</li>
+        <li><strong>Flashings &amp; leadwork</strong> — chimneys, skylights, where roof meets wall</li>
+        <li><strong>Ridge &amp; hip repairs</strong> — re-bedding, repointing, loose ridge tiles</li>
+        <li><strong>Broken or slipped tiles</strong> — single repairs to larger sections</li>
+        <li><strong>Chimney repairs</strong> — repointing, flashing, stack repairs</li>
+        <li><strong>Velux &amp; roof light flashing</strong> — reseal and replace where needed</li>
+      </ul>
+    </div>
+    <div class="svc-images">
+      <img src="img-old-slate-before.jpg" alt="Old slate roof before repair">
+      <img src="img-old-tiles-before.jpg" alt="Old tiles before replacement">
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section style="background:var(--rule);padding:6vmax 5vw">
+  <p class="section-label">How it works</p>
+  <h2>No guesswork.<br><em>Proper diagnosis.</em></h2>
+  <div class="process-steps">
+    <div class="process-step">
+      <div class="process-step-num">01</div>
+      <h4>Inspection &amp; Diagnosis</h4>
+      <p>Leon visits personally to find the source of the problem. He checks the full roof — not just the obvious area. Leaks are often not where they appear inside the property.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-num">02</div>
+      <h4>Clear Written Quote</h4>
+      <p>You get a clear written price for the repair. No vague estimates. We tell you exactly what needs doing, why, and what it will cost before any work starts.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-num">03</div>
+      <h4>Repair Done Right</h4>
+      <p>We fix the cause properly. Not a temporary fix — a real repair that lasts. Site left clean when done. If anything else needs attention, we tell you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GRID -->
+<div class="services-photo-grid">
+  <img src="img-old-slate-before.jpg" alt="Old slate roof before repair">
+  <img src="img-slate-velux.jpg" alt="Slate roof with Velux flashing">
+  <img src="img-new-tiles-red.jpg" alt="New tiles after replacement">
+</div>
+
+<!-- TESTIMONIAL -->
+<section id="testimonials" style="padding:6vmax 5vw">
+  <div class="testi-feature">
+    <div class="testi-stars">
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+    </div>
+    <blockquote>"Kass Roofing did a great job on my house. Great advice on all the different types and colours of tiles. Very quick and efficient with the work and all the lads were very respectful, leaving the property clean and tidy with a lovely looking new roof. Excellent service from start to finish and would highly recommend."</blockquote>
+    <div class="testi-author">
+      <div class="testi-name-row">
+        <span class="testi-name">Lee Drury</span>
+        <span class="testi-job">New Roof — Tile Replacement</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER SERVICES -->
+<div class="other-services">
+  <p class="section-label">Other services</p>
+  <h2>Also available<br>from <em>Kass Roofing.</em></h2>
+  <div class="other-services-grid">
+    <a href="service-pitched-roofs.html" class="other-service-card">
+      <div class="other-service-card-label">Replacements</div>
+      <div class="other-service-card-name">Pitched Roof Replacements</div>
+    </a>
+    <a href="service-flat-roofs.html" class="other-service-card">
+      <div class="other-service-card-label">Replacements</div>
+      <div class="other-service-card-name">Flat Roof Replacements</div>
+    </a>
+  </div>
+</div>
+
+<!-- CTA -->
+<div id="cta">
+  <div class="cta-left">
+    <h2>Got a leak or<br>roof <em>damage?</em></h2>
+    <p>Message us and we will come out to assess it. A clear written price before any work starts — no obligation to proceed.</p>
+  </div>
+  <div class="cta-right">
+    <div>
+      <div class="cta-number-label">Find us on Instagram</div>
+      <div class="cta-number">@kassroofing</div>
+    </div>
+    <a href="contact.html" class="btn-dark">
+      Get a Free Quote
+      <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col-brand">
+      <div class="footer-logo-wrap">
+        <img src="logo.jpg" alt="Kass Roofing">
+        <div class="footer-brand-name">
+          Kass Roofing
+          <span>Hull &amp; East Yorkshire</span>
+        </div>
+      </div>
+      <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+    </div>
+    <div>
+      <p class="footer-nav-title">Navigation</p>
+      <ul class="footer-nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="areas.html">Areas</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-nav-title">Contact</p>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+        </div>
+        <span>Hull, East Yorkshire</span>
+      </div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
+      </div>
+      <div class="footer-contact-item">
+        <div class="footer-contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <a href="contact.html">Free Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Kass Roofing. All rights reserved.</p>
+    <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
