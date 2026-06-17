@@ -1003,7 +1003,7 @@ footer{background:var(--rule);border-top:3px solid var(--accent)}
   .hero-scroll{display:none}
 
   #trust{grid-template-columns:1fr}
-  .trust-item{border-right:none;border-bottom:1px solid rgba(0,0,0,0.07);padding:1.35rem 6vw}
+  .trust-item{border-right:none;border-bottom:1px solid rgba(0,0,0,0.07);padding:1.35rem 6vw;justify-content:flex-start}
   .trust-item:last-child{border-bottom:none}
 
   #intro{grid-template-columns:1fr;gap:3rem}
