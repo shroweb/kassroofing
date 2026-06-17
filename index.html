@@ -17,7 +17,16 @@
     <img src="logo.jpg" alt="Kass Roofing">
   </a>
   <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
+    <li class="nav-dropdown">
+      <a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></a>
+      <div class="nav-dropdown-menu">
+        <a href="service-pitched-roofs.html">Pitched Roof Replacements</a>
+        <a href="service-flat-roofs.html">Flat Roof Replacements</a>
+        <a href="service-repairs.html">Repairs &amp; Leak Fixes</a>
+        <hr>
+        <a href="services.html" class="nav-dropdown-all">All Services</a>
+      </div>
+    </li>
     <li><a href="about.html">About</a></li>
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="areas.html">Areas</a></li>
@@ -32,6 +41,11 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="services.html" onclick="toggleMenu()">Services</a>
+  <div class="mobile-sub-links">
+    <a href="service-pitched-roofs.html" onclick="toggleMenu()">Pitched Roofs</a>
+    <a href="service-flat-roofs.html" onclick="toggleMenu()">Flat Roofs</a>
+    <a href="service-repairs.html" onclick="toggleMenu()">Repairs &amp; Leaks</a>
+  </div>
   <a href="about.html" onclick="toggleMenu()">About</a>
   <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
   <a href="areas.html" onclick="toggleMenu()">Areas</a>
@@ -42,7 +56,10 @@
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg">
-    <img src="img-new-slate-sky.jpg" alt="New slate roof by Kass Roofing">
+    <div class="hero-bg-slide"><img src="img-new-slate-sky.jpg" alt="New slate roof by Kass Roofing"></div>
+    <div class="hero-bg-slide" style="animation-delay:-15s"><img src="687771076_122100954074599300_303309072041084164_n.jpg" alt="New slate roof with Velux windows by Kass Roofing"></div>
+    <div class="hero-bg-slide" style="animation-delay:-10s"><img src="707855534_18084899549266007_2150477958519005552_n.jpg" alt="New build roofing project by Kass Roofing"></div>
+    <div class="hero-bg-slide" style="animation-delay:-5s"><img src="725006131_18087996200266007_8791691543506279159_n.jpg" alt="Completed terracotta roof replacement by Kass Roofing"></div>
   </div>
   <div class="hero-content">
     <p class="hero-eyebrow">Roofing Specialists — Hull &amp; East Yorkshire</p>
@@ -107,6 +124,8 @@
   </div>
 </div>
 
+<div class="section-rule"></div>
+
 <!-- INTRO -->
 <section id="intro">
   <div class="intro-text">
@@ -138,48 +157,56 @@
   </div>
 </section>
 
+<div class="section-rule"></div>
+
 <!-- SERVICES PREVIEW -->
 <section id="services">
   <p class="section-label">What we do</p>
   <h2>Every type<br>of <em>roofing.</em></h2>
-  <div class="services-groups">
-    <div class="service-group">
-      <h3 class="service-group-title">Replacements</h3>
-      <div class="service-feature">
-        <span class="service-feature-name">Pitched Roofs</span>
-        <p>Full re-roofing on houses and bungalows. Tiled, slated, any pitch. We advise on tile types and colours, and leave the site clean and tidy.</p>
+  <div class="svc-image-cards">
+    <a href="service-pitched-roofs.html" class="svc-image-card">
+      <div class="svc-image-card-img">
+        <img src="img-bungalow-complete.jpg" alt="Pitched roof replacement">
       </div>
-      <div class="service-feature">
-        <span class="service-feature-name">Flat Roofs</span>
-        <p>Flat roof replacement using modern, long-lasting materials. We assess the structure and advise the best solution for your property.</p>
+      <div class="svc-image-card-body">
+        <div class="svc-image-card-label">Replacements</div>
+        <div class="svc-image-card-name">Pitched Roof Replacements</div>
+        <p class="svc-image-card-desc">Full re-roofing on houses and bungalows. Tiled, slated, any pitch. Honest advice on materials and a clean finish every time.</p>
+        <span class="svc-image-card-link">Learn more <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg></span>
       </div>
-    </div>
-    <div class="service-group-stack">
-      <div class="service-group service-group--small">
-        <h3 class="service-group-title">Repairs &amp; Leaks</h3>
-        <ul class="service-mini-list">
-          <li><strong>Leak Investigation</strong> — Found and fixed properly, first time.</li>
-          <li><strong>Storm &amp; Damage Repairs</strong> — Missing tiles, ridges, emergency call-outs.</li>
-          <li><strong>Flashings &amp; Leadwork</strong> — Chimneys, skylights, abutments.</li>
-        </ul>
+    </a>
+    <a href="service-flat-roofs.html" class="svc-image-card">
+      <div class="svc-image-card-img">
+        <img src="img-manor-scaffold.jpg" alt="Flat roof replacement">
       </div>
-      <div class="service-group service-group--small">
-        <h3 class="service-group-title">Other Works</h3>
-        <ul class="service-mini-list">
-          <li><strong>Chimney Work</strong> — Pointing, re-flashing, stack repairs.</li>
-          <li><strong>Guttering &amp; Fascias</strong> — Replacement and repair.</li>
-          <li><strong>Velux &amp; Roof Lights</strong> — Supply, fit, and flash.</li>
-        </ul>
+      <div class="svc-image-card-body">
+        <div class="svc-image-card-label">Replacements</div>
+        <div class="svc-image-card-name">Flat Roof Replacements</div>
+        <p class="svc-image-card-desc">Modern flat roof systems that last. We assess the structure, advise the best solution, and install it properly — no shortcuts.</p>
+        <span class="svc-image-card-link">Learn more <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg></span>
       </div>
-    </div>
+    </a>
+    <a href="service-repairs.html" class="svc-image-card">
+      <div class="svc-image-card-img">
+        <img src="img-old-tiles-before.jpg" alt="Roof repairs and leak fixes">
+      </div>
+      <div class="svc-image-card-body">
+        <div class="svc-image-card-label">Repairs</div>
+        <div class="svc-image-card-name">Repairs &amp; Leak Fixes</div>
+        <p class="svc-image-card-desc">Leaks, storm damage, missing tiles, failed flashings. We find the cause — not just the symptom — and fix it properly, first time.</p>
+        <span class="svc-image-card-link">Learn more <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg></span>
+      </div>
+    </a>
   </div>
   <div class="section-foot">
     <a href="services.html" class="view-all">
-      See Full Services List
+      See All Services
       <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
     </a>
   </div>
 </section>
+
+<div class="section-rule"></div>
 
 <!-- TESTIMONIALS -->
 <section id="testimonials">
@@ -188,17 +215,31 @@
       <p class="section-label">What customers say</p>
       <h2>Real reviews.<br><em>Every time.</em></h2>
     </div>
-    <div class="testi-rating">
-      <span class="testi-rating-num">5.0</span>
-      <div>
-        <div class="testi-stars">
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+    <div class="testi-header-right">
+      <div class="testi-rating">
+        <span class="testi-rating-num">5.0</span>
+        <div>
+          <div class="testi-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span class="testi-rating-label">5-Star Reviews</span>
         </div>
-        <span class="testi-rating-label">5-Star Reviews</span>
+      </div>
+      <div class="testi-google-badge">
+        <svg class="google-g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg>
+        <div>
+          <div class="testi-google-title">Google Reviews</div>
+          <div class="testi-google-sub">Verified 5 stars</div>
+        </div>
       </div>
     </div>
   </div>
@@ -260,6 +301,8 @@
   </div>
 </section>
 
+<div class="section-rule"></div>
+
 <!-- GALLERY -->
 <section id="gallery">
   <p class="section-label">Our work</p>
@@ -309,6 +352,29 @@
     </a>
   </div>
 </section>
+
+<div class="section-rule"></div>
+
+<!-- BEFORE / AFTER -->
+<section id="before-after">
+  <p class="section-label">See the difference</p>
+  <h2>Before &amp;<br><em>after.</em></h2>
+  <p class="ba-intro">A complete slate roof replacement in East Yorkshire. Drag the handle to compare.</p>
+  <div class="ba-slider" id="baSlider">
+    <img class="ba-img ba-img--after" src="687771076_122100954074599300_303309072041084164_n.jpg" alt="After: new slate roof with Velux windows">
+    <img class="ba-img ba-img--before" src="689846410_122100954080599300_7257944607776351341_n.jpg" alt="Before: old mossy slate roof">
+    <div class="ba-handle" id="baHandle">
+      <div class="ba-handle-line"></div>
+      <div class="ba-handle-btn">
+        <svg viewBox="0 0 24 24"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
+      </div>
+    </div>
+    <div class="ba-label ba-label--before">Before</div>
+    <div class="ba-label ba-label--after">After</div>
+  </div>
+</section>
+
+<div class="section-rule"></div>
 
 <!-- COVERAGE PREVIEW -->
 <section id="coverage">
@@ -373,43 +439,42 @@
   <div class="footer-inner">
     <div class="footer-col-brand">
       <div class="footer-logo-wrap">
-        <img src="logo.jpg" alt="Kass Roofing">
         <div class="footer-brand-name">
           Kass Roofing
           <span>Hull &amp; East Yorkshire</span>
         </div>
       </div>
       <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-social-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @kassroofing
+      </a>
     </div>
     <div>
-      <p class="footer-nav-title">Navigation</p>
+      <p class="footer-nav-title">Services</p>
       <ul class="footer-nav-links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="areas.html">Areas</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="service-pitched-roofs.html">Pitched Roof Replacements</a></li>
+        <li><a href="service-flat-roofs.html">Flat Roof Replacements</a></li>
+        <li><a href="service-repairs.html">Repairs &amp; Leak Fixes</a></li>
+      </ul>
+      <p class="footer-nav-title footer-nav-title--spaced">Navigate</p>
+      <ul class="footer-nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="reviews.html">Customer Reviews</a></li>
+        <li><a href="areas.html">Areas We Cover</a></li>
+        <li><a href="contact.html">Contact &amp; Quotes</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer-nav-title">Contact</p>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-        </div>
-        <span>Hull, East Yorkshire</span>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="contact.html">Free Quote</a>
+      <p class="footer-nav-title">Get a free quote</p>
+      <p class="footer-contact-cta">Message us on Instagram and we will arrange a free site visit. A clear written price before any work starts.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-ig-link">
+        Message on Instagram
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+      <div class="footer-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hull &amp; East Yorkshire
       </div>
     </div>
   </div>

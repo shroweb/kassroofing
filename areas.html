@@ -17,7 +17,16 @@
     <img src="logo.jpg" alt="Kass Roofing">
   </a>
   <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
+    <li class="nav-dropdown">
+      <a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></a>
+      <div class="nav-dropdown-menu">
+        <a href="service-pitched-roofs.html">Pitched Roof Replacements</a>
+        <a href="service-flat-roofs.html">Flat Roof Replacements</a>
+        <a href="service-repairs.html">Repairs &amp; Leak Fixes</a>
+        <hr>
+        <a href="services.html" class="nav-dropdown-all">All Services</a>
+      </div>
+    </li>
     <li><a href="about.html">About</a></li>
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="areas.html" class="active">Areas</a></li>
@@ -32,6 +41,11 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="services.html" onclick="toggleMenu()">Services</a>
+  <div class="mobile-sub-links">
+    <a href="service-pitched-roofs.html" onclick="toggleMenu()">Pitched Roofs</a>
+    <a href="service-flat-roofs.html" onclick="toggleMenu()">Flat Roofs</a>
+    <a href="service-repairs.html" onclick="toggleMenu()">Repairs &amp; Leaks</a>
+  </div>
   <a href="about.html" onclick="toggleMenu()">About</a>
   <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
   <a href="areas.html" onclick="toggleMenu()">Areas</a>
@@ -40,38 +54,155 @@
 </div>
 
 <!-- PAGE HERO -->
-<section class="page-hero">
+<section class="page-hero page-hero--img">
+  <div class="page-hero-bg">
+    <img src="img-manor-scaffold.jpg" alt="Kass Roofing working across East Yorkshire">
+  </div>
   <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Areas</div>
   <p class="section-label">Where we work</p>
   <h1>Hull &amp; across<br><em>East Yorkshire.</em></h1>
   <p>Based in Hull, we cover the city and the surrounding area. If you are not sure we reach you, just ask — we almost certainly do.</p>
 </section>
 
-<!-- COVERAGE -->
-<section id="coverage" style="padding-top:0">
-  <div class="areas-directory">
-    <div class="directory-col">
-      <h5>Hull City</h5>
-      <p>West Hull, East Hull, North Hull, Bransholme, Longhill, Bilton, Sutton, Orchard Park, Anlaby Road, Spring Bank, Newland</p>
+<div class="section-rule"></div>
+
+<!-- INTRO -->
+<section class="areas-intro-section">
+  <div class="areas-intro-wrap">
+    <div class="areas-intro-text">
+      <p class="section-label">Our coverage</p>
+      <h2>Local to Hull,<br>reaching across <em>East Yorkshire.</em></h2>
+      <p>We are a Hull-based roofing company and do the vast majority of our work within the city and the surrounding towns and villages. Being local means we can visit quickly, know the property types in the area, and are easy to reach if you have any questions after the job.</p>
+      <p>We regularly work as far as Bridlington, Driffield, Goole, and Howden. If you are outside Hull, just get in touch — we will let you know straight away.</p>
+      <a href="contact.html" class="btn-primary" style="margin-top:0.5rem">
+        Ask About Your Area
+        <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
     </div>
-    <div class="directory-col">
-      <h5>East Yorkshire Villages</h5>
-      <p>Cottingham, Hessle, Anlaby, Willerby, Kirkella, Swanland, North Ferriby, Brough, Elloughton, Welton, Kirk Ella</p>
+    <div class="areas-stats">
+      <div class="areas-stat-card">
+        <div class="areas-stat-num">Hull</div>
+        <div class="areas-stat-label">City centre and all surrounding areas</div>
+      </div>
+      <div class="areas-stat-card">
+        <div class="areas-stat-num">East Yorkshire</div>
+        <div class="areas-stat-label">Beverley, Cottingham, Hessle and beyond</div>
+      </div>
+      <div class="areas-stat-card">
+        <div class="areas-stat-num">Further Afield</div>
+        <div class="areas-stat-label">Bridlington, Goole, Driffield &amp; surrounding villages</div>
+      </div>
     </div>
-    <div class="directory-col">
-      <h5>East Yorkshire Towns</h5>
-      <p>Beverley, Howden, Goole, Bridlington, Driffield, Market Weighton and surrounding villages</p>
-    </div>
-  </div>
-  <div class="section-foot">
-    <a href="contact.html" class="btn-primary">
-      Get a Free Quote
-      <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
-    </a>
   </div>
 </section>
 
-<!-- GALLERY STRIP -->
+<div class="section-rule"></div>
+
+<!-- COVERAGE DIRECTORY -->
+<section id="coverage">
+  <p class="section-label">Full coverage list</p>
+  <h2>Areas we regularly<br><em>work in.</em></h2>
+  <div class="areas-directory-grid">
+    <div class="areas-directory-card">
+      <div class="areas-directory-card-header">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hull City
+      </div>
+      <ul class="areas-list">
+        <li>West Hull</li>
+        <li>East Hull</li>
+        <li>North Hull</li>
+        <li>Bransholme</li>
+        <li>Longhill</li>
+        <li>Bilton</li>
+        <li>Sutton</li>
+        <li>Orchard Park</li>
+        <li>Anlaby Road</li>
+        <li>Spring Bank</li>
+        <li>Newland</li>
+        <li>Chanterlands</li>
+      </ul>
+    </div>
+    <div class="areas-directory-card">
+      <div class="areas-directory-card-header">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        East Yorkshire Villages
+      </div>
+      <ul class="areas-list">
+        <li>Cottingham</li>
+        <li>Hessle</li>
+        <li>Anlaby</li>
+        <li>Willerby</li>
+        <li>Kirkella</li>
+        <li>Swanland</li>
+        <li>North Ferriby</li>
+        <li>Brough</li>
+        <li>Elloughton</li>
+        <li>Welton</li>
+        <li>South Cave</li>
+        <li>Skidby</li>
+      </ul>
+    </div>
+    <div class="areas-directory-card">
+      <div class="areas-directory-card-header">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        East Yorkshire Towns
+      </div>
+      <ul class="areas-list">
+        <li>Beverley</li>
+        <li>Bridlington</li>
+        <li>Driffield</li>
+        <li>Goole</li>
+        <li>Howden</li>
+        <li>Market Weighton</li>
+        <li>Pocklington</li>
+        <li>Hornsea</li>
+        <li>Withernsea</li>
+        <li>Hedon</li>
+        <li>Patrington</li>
+        <li>Surrounding villages</li>
+      </ul>
+    </div>
+  </div>
+  <div class="areas-not-listed">
+    <p>Not listed? We cover most of East Yorkshire — <a href="contact.html">just ask us</a> and we will confirm straight away.</p>
+  </div>
+</section>
+
+<div class="section-rule"></div>
+
+<!-- WHY LOCAL -->
+<section class="areas-why-section">
+  <p class="section-label">Why local matters</p>
+  <h2>A Hull company,<br>doing <em>Hull work.</em></h2>
+  <div class="areas-why-grid">
+    <div class="areas-why-item">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      </div>
+      <h4>We Know the Area</h4>
+      <p>We work on Hull and East Yorkshire properties every week. We know the common issues with local property types and can often spot problems others miss.</p>
+    </div>
+    <div class="areas-why-item">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <h4>Fast Response</h4>
+      <p>Being local means we can visit quickly. No waiting weeks for a quote — we aim to come out and assess your roof as soon as possible.</p>
+    </div>
+    <div class="areas-why-item">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </div>
+      <h4>A Local Reputation</h4>
+      <p>Our reputation is built on word of mouth in Hull and East Yorkshire. We rely on local customers recommending us — so every job matters.</p>
+    </div>
+  </div>
+</section>
+
+<div class="section-rule"></div>
+
+<!-- PHOTO STRIP -->
 <div class="services-photo-grid">
   <img src="img-bungalow-complete.jpg" alt="Roof replacement in Hull">
   <img src="img-semi-detached.jpg" alt="Semi-detached roof replacement">
@@ -101,43 +232,42 @@
   <div class="footer-inner">
     <div class="footer-col-brand">
       <div class="footer-logo-wrap">
-        <img src="logo.jpg" alt="Kass Roofing">
         <div class="footer-brand-name">
           Kass Roofing
           <span>Hull &amp; East Yorkshire</span>
         </div>
       </div>
       <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-social-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @kassroofing
+      </a>
     </div>
     <div>
-      <p class="footer-nav-title">Navigation</p>
+      <p class="footer-nav-title">Services</p>
       <ul class="footer-nav-links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="areas.html">Areas</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="service-pitched-roofs.html">Pitched Roof Replacements</a></li>
+        <li><a href="service-flat-roofs.html">Flat Roof Replacements</a></li>
+        <li><a href="service-repairs.html">Repairs &amp; Leak Fixes</a></li>
+      </ul>
+      <p class="footer-nav-title footer-nav-title--spaced">Navigate</p>
+      <ul class="footer-nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="reviews.html">Customer Reviews</a></li>
+        <li><a href="areas.html">Areas We Cover</a></li>
+        <li><a href="contact.html">Contact &amp; Quotes</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer-nav-title">Contact</p>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-        </div>
-        <span>Hull, East Yorkshire</span>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="contact.html">Free Quote</a>
+      <p class="footer-nav-title">Get a free quote</p>
+      <p class="footer-contact-cta">Message us on Instagram and we will arrange a free site visit. A clear written price before any work starts.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-ig-link">
+        Message on Instagram
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+      <div class="footer-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hull &amp; East Yorkshire
       </div>
     </div>
   </div>

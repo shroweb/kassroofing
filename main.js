@@ -37,3 +37,27 @@ document.querySelectorAll('section:not(#hero), #trust, #cta, .page-hero').forEac
   el.style.transition = 'opacity 0.55s ease, transform 0.55s ease';
   observer.observe(el);
 });
+
+// Before / after slider
+(function(){
+  const slider = document.getElementById('baSlider');
+  if(!slider) return;
+  const before = slider.querySelector('.ba-img--before');
+  const handle = document.getElementById('baHandle');
+  let dragging = false;
+
+  function setPos(clientX){
+    const rect = slider.getBoundingClientRect();
+    const pct = Math.min(Math.max((clientX - rect.left) / rect.width * 100, 0), 100);
+    before.style.clipPath = 'inset(0 ' + (100 - pct) + '% 0 0)';
+    handle.style.left = pct + '%';
+  }
+
+  slider.addEventListener('mousedown', e => { dragging = true; setPos(e.clientX); e.preventDefault(); });
+  window.addEventListener('mousemove', e => { if(dragging) setPos(e.clientX); });
+  window.addEventListener('mouseup', () => { dragging = false; });
+
+  slider.addEventListener('touchstart', e => { dragging = true; setPos(e.touches[0].clientX); }, {passive:true});
+  window.addEventListener('touchmove', e => { if(dragging) setPos(e.touches[0].clientX); }, {passive:true});
+  window.addEventListener('touchend', () => { dragging = false; });
+})();

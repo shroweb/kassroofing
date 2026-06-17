@@ -17,7 +17,16 @@
     <img src="logo.jpg" alt="Kass Roofing">
   </a>
   <ul class="nav-links">
-    <li><a href="services.html" class="active">Services</a></li>
+    <li class="nav-dropdown">
+      <a href="services.html" class="nav-dropdown-trigger active">Services <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></a>
+      <div class="nav-dropdown-menu">
+        <a href="service-pitched-roofs.html">Pitched Roof Replacements</a>
+        <a href="service-flat-roofs.html">Flat Roof Replacements</a>
+        <a href="service-repairs.html">Repairs &amp; Leak Fixes</a>
+        <hr>
+        <a href="services.html" class="nav-dropdown-all">All Services</a>
+      </div>
+    </li>
     <li><a href="about.html">About</a></li>
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="areas.html">Areas</a></li>
@@ -32,6 +41,11 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="services.html" onclick="toggleMenu()">Services</a>
+  <div class="mobile-sub-links">
+    <a href="service-pitched-roofs.html" onclick="toggleMenu()">Pitched Roofs</a>
+    <a href="service-flat-roofs.html" onclick="toggleMenu()">Flat Roofs</a>
+    <a href="service-repairs.html" onclick="toggleMenu()">Repairs &amp; Leaks</a>
+  </div>
   <a href="about.html" onclick="toggleMenu()">About</a>
   <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
   <a href="areas.html" onclick="toggleMenu()">Areas</a>
@@ -165,43 +179,42 @@
   <div class="footer-inner">
     <div class="footer-col-brand">
       <div class="footer-logo-wrap">
-        <img src="logo.jpg" alt="Kass Roofing">
         <div class="footer-brand-name">
           Kass Roofing
           <span>Hull &amp; East Yorkshire</span>
         </div>
       </div>
       <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-social-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @kassroofing
+      </a>
     </div>
     <div>
-      <p class="footer-nav-title">Navigation</p>
+      <p class="footer-nav-title">Services</p>
       <ul class="footer-nav-links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="areas.html">Areas</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="service-pitched-roofs.html">Pitched Roof Replacements</a></li>
+        <li><a href="service-flat-roofs.html">Flat Roof Replacements</a></li>
+        <li><a href="service-repairs.html">Repairs &amp; Leak Fixes</a></li>
+      </ul>
+      <p class="footer-nav-title footer-nav-title--spaced">Navigate</p>
+      <ul class="footer-nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="reviews.html">Customer Reviews</a></li>
+        <li><a href="areas.html">Areas We Cover</a></li>
+        <li><a href="contact.html">Contact &amp; Quotes</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer-nav-title">Contact</p>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-        </div>
-        <span>Hull, East Yorkshire</span>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="contact.html">Free Quote</a>
+      <p class="footer-nav-title">Get a free quote</p>
+      <p class="footer-contact-cta">Message us on Instagram and we will arrange a free site visit. A clear written price before any work starts.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-ig-link">
+        Message on Instagram
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+      <div class="footer-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hull &amp; East Yorkshire
       </div>
     </div>
   </div>

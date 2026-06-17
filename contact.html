@@ -17,7 +17,16 @@
     <img src="logo.jpg" alt="Kass Roofing">
   </a>
   <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
+    <li class="nav-dropdown">
+      <a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></a>
+      <div class="nav-dropdown-menu">
+        <a href="service-pitched-roofs.html">Pitched Roof Replacements</a>
+        <a href="service-flat-roofs.html">Flat Roof Replacements</a>
+        <a href="service-repairs.html">Repairs &amp; Leak Fixes</a>
+        <hr>
+        <a href="services.html" class="nav-dropdown-all">All Services</a>
+      </div>
+    </li>
     <li><a href="about.html">About</a></li>
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="areas.html">Areas</a></li>
@@ -32,6 +41,11 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="services.html" onclick="toggleMenu()">Services</a>
+  <div class="mobile-sub-links">
+    <a href="service-pitched-roofs.html" onclick="toggleMenu()">Pitched Roofs</a>
+    <a href="service-flat-roofs.html" onclick="toggleMenu()">Flat Roofs</a>
+    <a href="service-repairs.html" onclick="toggleMenu()">Repairs &amp; Leaks</a>
+  </div>
   <a href="about.html" onclick="toggleMenu()">About</a>
   <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
   <a href="areas.html" onclick="toggleMenu()">Areas</a>
@@ -40,38 +54,79 @@
 </div>
 
 <!-- PAGE HERO -->
-<section class="page-hero">
+<section class="page-hero page-hero--img">
+  <div class="page-hero-bg">
+    <img src="img-new-slate-sky.jpg" alt="New slate roof by Kass Roofing">
+  </div>
   <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Contact</div>
   <p class="section-label">Get in touch</p>
   <h1>Need a roofer?<br><em>Let's talk.</em></h1>
-  <p>Message us on Instagram. We will arrange a free site visit and give you a clear, written quote with no obligation.</p>
+  <p>Fill in the form below or message us on Instagram — we will get back to you quickly and arrange a free site visit.</p>
 </section>
 
-<!-- INTRO -->
-<section class="contact-intro-section">
-  <div class="contact-intro-wrap">
-    <div class="contact-intro-text">
-      <p class="section-label">Why choose us</p>
-      <h2>A clear price.<br>No vague <em>estimates.</em></h2>
-      <p>Leon leads every job personally. The person who gives you the quote is the person responsible for delivering it. We show up on time, communicate throughout, and finish the job properly.</p>
-      <p>Based in Hull, covering the whole city and East Yorkshire. Message us and we will get back to you quickly.</p>
-    </div>
-    <div class="intro-visual-box">
-      <div class="intro-stat-row">
-        <div class="intro-stat">
-          <span class="intro-stat-num">5.0</span>
-          <span class="intro-stat-label">Star Rating</span>
+<div class="section-rule"></div>
+
+<!-- CONTACT FORM -->
+<section class="contact-form-section">
+  <div class="contact-form-wrap">
+    <div class="contact-form-text">
+      <p class="section-label">Request a quote</p>
+      <h2>Tell us about<br>your <em>roof.</em></h2>
+      <p>Fill in your details and we will get back to you to arrange a free site visit. Leon comes out personally — no obligation, just honest advice and a clear written price.</p>
+      <div class="contact-reassurance">
+        <div class="reassurance-item">
+          <svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg>
+          Free site visit included
         </div>
-        <div class="intro-stat">
-          <span class="intro-stat-num">Free</span>
-          <span class="intro-stat-label">Site Visits</span>
+        <div class="reassurance-item">
+          <svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg>
+          Clear written quote before any work starts
+        </div>
+        <div class="reassurance-item">
+          <svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg>
+          No obligation to proceed
         </div>
       </div>
-      <p class="intro-quote">"The whole process was professional, reliable, and stress-free. I would strongly recommend Kass Roofing."</p>
-      <p class="intro-quote-attr">Paul Smith — Tiled &amp; Flat Roof Replacement</p>
     </div>
+    <form class="contact-form" action="#" method="POST">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="John Smith" required>
+        </div>
+        <div class="form-field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="07700 000000" required>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="address">Your address or area</label>
+        <input type="text" id="address" name="address" placeholder="e.g. Cottingham, Hull HU16" required>
+      </div>
+      <div class="form-field">
+        <label for="service">Type of work</label>
+        <select id="service" name="service" required>
+          <option value="" disabled selected>Select a service...</option>
+          <option value="pitched-replacement">Pitched Roof Replacement</option>
+          <option value="flat-replacement">Flat Roof Replacement</option>
+          <option value="repair">Repair or Leak Fix</option>
+          <option value="chimney">Chimney / Flashings</option>
+          <option value="other">Other / Not Sure</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="message">Tell us about the work</label>
+        <textarea id="message" name="message" rows="4" placeholder="Describe the issue or work needed. You can also send photos via Instagram after submitting..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">
+        Send Enquiry
+        <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </button>
+    </form>
   </div>
 </section>
+
+<div class="section-rule"></div>
 
 <!-- HOW IT WORKS -->
 <section class="contact-process-section">
@@ -80,8 +135,8 @@
   <div class="process-steps">
     <div class="process-step">
       <div class="process-step-num">01</div>
-      <h4>Message Us</h4>
-      <p>Drop us a message on Instagram — @kassroofing. Tell us the type of work, your location, and any photos you have. The more detail, the better.</p>
+      <h4>Send Your Enquiry</h4>
+      <p>Fill in the form above or message us on Instagram — @kassroofing. Tell us the type of work, your location, and any photos you have.</p>
     </div>
     <div class="process-step">
       <div class="process-step-num">02</div>
@@ -91,21 +146,23 @@
     <div class="process-step">
       <div class="process-step-num">03</div>
       <h4>Clear Written Quote</h4>
-      <p>You receive a clear, written price. No vague estimates, no hidden costs. If you want to go ahead, we book you in. If not, there is no pressure at all.</p>
+      <p>You receive a clear, written price. No vague estimates, no hidden costs. If you want to go ahead, we book you in. If not, no pressure at all.</p>
     </div>
   </div>
 </section>
 
+<div class="section-rule"></div>
+
 <!-- INSTAGRAM BLOCK -->
 <section class="contact-ig-block">
   <div class="contact-ig-left">
-    <div class="contact-ig-label">Fastest way to reach us</div>
+    <div class="contact-ig-label">Prefer Instagram?</div>
     <div class="contact-ig-handle">@kassroofing</div>
-    <p class="contact-ig-sub">Message us directly on Instagram. We respond quickly and can arrange a site visit from there. It is the easiest way to get the ball rolling.</p>
+    <p class="contact-ig-sub">Message us directly on Instagram. We respond quickly and can arrange a site visit from there — it is the easiest way to get the ball rolling.</p>
   </div>
   <div class="contact-ig-right">
-    <h3>Ready to get a free quote?</h3>
-    <p>Tell us about the job and where you are based. A photo always helps — send one through and we can often give you an initial idea before the visit.</p>
+    <h3>Ready to get started?</h3>
+    <p>Message us directly and we will come back to you the same day. Send a photo of the roof if you have one — it really helps.</p>
     <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="btn-dark">
       Message on Instagram
       <svg viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
@@ -113,34 +170,11 @@
   </div>
 </section>
 
-<!-- CONTACT DETAIL CARDS -->
-<section class="contact-details">
-  <p class="section-label">The details</p>
-  <h2>What to <em>know.</em></h2>
-  <div class="contact-details-grid">
-    <div class="contact-detail-card">
-      <h5>Based in</h5>
-      <span class="contact-detail-main">Hull, East Yorkshire</span>
-      <p class="contact-detail-sub">We cover Hull city and the surrounding East Yorkshire area. If you are not sure we reach you, just ask.</p>
-    </div>
-    <div class="contact-detail-card">
-      <h5>Find us</h5>
-      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="contact-detail-main">@kassroofing</a>
-      <p class="contact-detail-sub">Instagram is our primary contact. Message us there for the fastest response.</p>
-    </div>
-    <div class="contact-detail-card">
-      <h5>What to include</h5>
-      <span class="contact-detail-main">Type of work &amp; location</span>
-      <p class="contact-detail-sub">Photos of the roof, your address, and a description of what you need. The more detail, the faster we can help.</p>
-    </div>
-  </div>
-</section>
-
 <!-- CTA -->
 <div id="cta">
   <div class="cta-left">
-    <h2>Message us<br>today.</h2>
-    <p>Tell us about the job and where you are based. We will get back to you quickly and arrange a free site visit and written quote.</p>
+    <h2>Based in Hull,<br>covering <em>East Yorkshire.</em></h2>
+    <p>Not sure if we cover your area? Just ask — the answer is almost certainly yes. We work across Hull and into East Yorkshire.</p>
   </div>
   <div class="cta-right">
     <div>
@@ -159,43 +193,42 @@
   <div class="footer-inner">
     <div class="footer-col-brand">
       <div class="footer-logo-wrap">
-        <img src="logo.jpg" alt="Kass Roofing">
         <div class="footer-brand-name">
           Kass Roofing
           <span>Hull &amp; East Yorkshire</span>
         </div>
       </div>
       <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-social-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @kassroofing
+      </a>
     </div>
     <div>
-      <p class="footer-nav-title">Navigation</p>
+      <p class="footer-nav-title">Services</p>
       <ul class="footer-nav-links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="areas.html">Areas</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="service-pitched-roofs.html">Pitched Roof Replacements</a></li>
+        <li><a href="service-flat-roofs.html">Flat Roof Replacements</a></li>
+        <li><a href="service-repairs.html">Repairs &amp; Leak Fixes</a></li>
+      </ul>
+      <p class="footer-nav-title footer-nav-title--spaced">Navigate</p>
+      <ul class="footer-nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="reviews.html">Customer Reviews</a></li>
+        <li><a href="areas.html">Areas We Cover</a></li>
+        <li><a href="contact.html">Contact &amp; Quotes</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer-nav-title">Contact</p>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-        </div>
-        <span>Hull, East Yorkshire</span>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="contact.html">Free Quote</a>
+      <p class="footer-nav-title">Get a free quote</p>
+      <p class="footer-contact-cta">Message us on Instagram and we will arrange a free site visit. A clear written price before any work starts.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-ig-link">
+        Message on Instagram
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+      <div class="footer-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hull &amp; East Yorkshire
       </div>
     </div>
   </div>

@@ -17,7 +17,16 @@
     <img src="logo.jpg" alt="Kass Roofing">
   </a>
   <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
+    <li class="nav-dropdown">
+      <a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></a>
+      <div class="nav-dropdown-menu">
+        <a href="service-pitched-roofs.html">Pitched Roof Replacements</a>
+        <a href="service-flat-roofs.html">Flat Roof Replacements</a>
+        <a href="service-repairs.html">Repairs &amp; Leak Fixes</a>
+        <hr>
+        <a href="services.html" class="nav-dropdown-all">All Services</a>
+      </div>
+    </li>
     <li><a href="about.html">About</a></li>
     <li><a href="reviews.html" class="active">Reviews</a></li>
     <li><a href="areas.html">Areas</a></li>
@@ -32,6 +41,11 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="services.html" onclick="toggleMenu()">Services</a>
+  <div class="mobile-sub-links">
+    <a href="service-pitched-roofs.html" onclick="toggleMenu()">Pitched Roofs</a>
+    <a href="service-flat-roofs.html" onclick="toggleMenu()">Flat Roofs</a>
+    <a href="service-repairs.html" onclick="toggleMenu()">Repairs &amp; Leaks</a>
+  </div>
   <a href="about.html" onclick="toggleMenu()">About</a>
   <a href="reviews.html" onclick="toggleMenu()">Reviews</a>
   <a href="areas.html" onclick="toggleMenu()">Areas</a>
@@ -40,40 +54,58 @@
 </div>
 
 <!-- PAGE HERO -->
-<section class="page-hero">
+<section class="page-hero page-hero--img">
+  <div class="page-hero-bg">
+    <img src="img-new-terracotta.jpg" alt="New roof tiles by Kass Roofing">
+  </div>
   <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Reviews</div>
   <p class="section-label">What customers say</p>
   <h1>Straight from the people<br>we have <em>worked for.</em></h1>
-  <p>Real reviews from real jobs across Hull and East Yorkshire.</p>
+  <p>Real reviews from real jobs across Hull and East Yorkshire. Every word written by a customer, not us.</p>
 </section>
 
-<!-- FEATURED REVIEW -->
-<div class="reviews-featured">
-  <blockquote>"He turned up for the initial meeting exactly when agreed, followed this up with a site visit to arrange the scaffolding, and came to site at the start of the job to introduce his team. The job was completed on time, within the agreed budget, and to a very high standard. The whole process was professional, reliable, and stress-free."</blockquote>
-  <cite>Paul Smith — Tiled &amp; Flat Roof Replacement, Hull</cite>
-</div>
+<div class="section-rule"></div>
 
-<!-- TESTIMONIALS GRID -->
-<section id="testimonials" style="padding-top:0">
-  <div class="testi-header">
-    <div>
-      <p class="section-label">All reviews</p>
-      <h2>What our customers<br><em>say.</em></h2>
+<!-- RATING SUMMARY -->
+<section class="reviews-summary-section">
+  <div class="reviews-summary-inner">
+    <div class="reviews-summary-rating">
+      <div class="reviews-summary-num">5.0</div>
+      <div class="reviews-summary-stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <div class="reviews-summary-label">5-Star Rating</div>
     </div>
-    <div class="testi-rating">
-      <span class="testi-rating-num">5.0</span>
-      <div>
-        <div class="testi-stars">
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-        </div>
-        <span class="testi-rating-label">5-Star Reviews</span>
+    <div class="reviews-summary-divider"></div>
+    <div class="reviews-summary-google">
+      <svg class="google-g" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+        <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+        <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+        <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+      </svg>
+      <div class="reviews-summary-google-text">
+        <div class="reviews-summary-google-title">Google Reviews</div>
+        <div class="reviews-summary-google-sub">Consistently 5 stars</div>
       </div>
     </div>
+    <div class="reviews-summary-divider"></div>
+    <div class="reviews-summary-quote">
+      <p>"Every word of these reviews was written by a customer. We do not ask people to leave reviews — they do it because they want to."</p>
+    </div>
   </div>
+</section>
+
+<div class="section-rule"></div>
+
+<!-- REVIEWS GRID -->
+<section id="testimonials">
+  <p class="section-label">All reviews</p>
+  <h2>What our customers<br><em>say.</em></h2>
   <div class="testi-grid">
     <div class="testi-card">
       <div class="testi-stars">
@@ -83,7 +115,7 @@
         <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       </div>
-      <blockquote>"We found it really difficult to find a reliable local roofing company to replace our tiled and flat roof. Several people either failed to turn up to provide a quote or did not arrive to carry out the work as agreed. Leon at Kass Roofing was completely different. He turned up for the initial meeting exactly when agreed, followed this up with a site visit to arrange the scaffolding, and came to site at the start of the job to introduce his team, making sure everyone knew what was happening. The job was completed on time, within the agreed budget, and to a very high standard. The whole process was professional, reliable, and stress-free. If you need roofing help or honest advice, I would strongly recommend Kass Roofing."</blockquote>
+      <blockquote>"We found it really difficult to find a reliable local roofing company to replace our tiled and flat roof. Several people either failed to turn up to provide a quote or did not arrive to carry out the work as agreed. Leon at Kass Roofing was completely different. He turned up for the initial meeting exactly when agreed, followed this up with a site visit to arrange the scaffolding, and came to site at the start of the job to introduce his team. The job was completed on time, within the agreed budget, and to a very high standard. The whole process was professional, reliable, and stress-free. If you need roofing help or honest advice, I would strongly recommend Kass Roofing."</blockquote>
       <div class="testi-author">
         <div class="testi-name-row">
           <span class="testi-name">Paul Smith</span>
@@ -99,7 +131,7 @@
         <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       </div>
-      <blockquote>"We needed a complete new roof on our 70 year old bungalow. Kass Roofing were recommended by a builder who we knew and trusted so we gave them the job. Kass Roofing were very professional and we were happy to have them around our premises. They did an excellent job at a fair price and I would be happy to recommend them to any prospective customer."</blockquote>
+      <blockquote>"We needed a complete new roof on our 70 year old bungalow. Kass Roofing were recommended by a builder who we knew and trusted so we gave them the job. They were very professional and we were happy to have them around our premises. They did an excellent job at a fair price and I would be happy to recommend them to any prospective customer."</blockquote>
       <div class="testi-author">
         <div class="testi-name-row">
           <span class="testi-name">Norman Barnes</span>
@@ -126,10 +158,19 @@
   </div>
 </section>
 
+<div class="section-rule"></div>
+
+<!-- PHOTO STRIP -->
+<div class="services-photo-grid">
+  <img src="img-new-terracotta.jpg" alt="New terracotta roof tiles">
+  <img src="img-bungalow-complete.jpg" alt="Completed bungalow re-roof">
+  <img src="img-new-tiles-red.jpg" alt="New red roof tiles">
+</div>
+
 <!-- CTA -->
 <div id="cta">
   <div class="cta-left">
-    <h2>Ready to join our<br>happy customers?</h2>
+    <h2>Ready to join our<br><em>happy customers?</em></h2>
     <p>Message us for a free, no-obligation quote. We will visit the site, assess the work, and give you a clear price — no vague estimates, no surprises.</p>
   </div>
   <div class="cta-right">
@@ -149,43 +190,42 @@
   <div class="footer-inner">
     <div class="footer-col-brand">
       <div class="footer-logo-wrap">
-        <img src="logo.jpg" alt="Kass Roofing">
         <div class="footer-brand-name">
           Kass Roofing
           <span>Hull &amp; East Yorkshire</span>
         </div>
       </div>
       <p class="footer-tagline">Local roofers covering Hull and East Yorkshire. Replacements, repairs, and leak fixes — every job done properly.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-social-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @kassroofing
+      </a>
     </div>
     <div>
-      <p class="footer-nav-title">Navigation</p>
+      <p class="footer-nav-title">Services</p>
       <ul class="footer-nav-links">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="areas.html">Areas</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="service-pitched-roofs.html">Pitched Roof Replacements</a></li>
+        <li><a href="service-flat-roofs.html">Flat Roof Replacements</a></li>
+        <li><a href="service-repairs.html">Repairs &amp; Leak Fixes</a></li>
+      </ul>
+      <p class="footer-nav-title footer-nav-title--spaced">Navigate</p>
+      <ul class="footer-nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="reviews.html">Customer Reviews</a></li>
+        <li><a href="areas.html">Areas We Cover</a></li>
+        <li><a href="contact.html">Contact &amp; Quotes</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer-nav-title">Contact</p>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-        </div>
-        <span>Hull, East Yorkshire</span>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener">@kassroofing</a>
-      </div>
-      <div class="footer-contact-item">
-        <div class="footer-contact-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-        </div>
-        <a href="contact.html">Free Quote</a>
+      <p class="footer-nav-title">Get a free quote</p>
+      <p class="footer-contact-cta">Message us on Instagram and we will arrange a free site visit. A clear written price before any work starts.</p>
+      <a href="https://www.instagram.com/kassroofing" target="_blank" rel="noopener" class="footer-ig-link">
+        Message on Instagram
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg>
+      </a>
+      <div class="footer-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hull &amp; East Yorkshire
       </div>
     </div>
   </div>
